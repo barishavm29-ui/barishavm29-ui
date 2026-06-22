@@ -1,10 +1,7 @@
 <div align="center">
 
-![Header](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Barisha%20V%20M&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=AI%20%26%20Data%20Science%20%7C%20Sustainability%20Tech%20%7C%20Climate%20Policy&descAlignY=62&descSize=16)
-
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Playfair+Display&weight=700&size=26&duration=3000&pause=1000&color=1a1a2e&center=true&vCenter=true&width=750&lines=Full+Stack+Developer+%7C+Sustainability+Technologist;Building+ESG+%26+Climate+Analytics+Tools;AI+%2B+Data+Science+Graduate+%7C+GPA+8.43;Young+Scientist+Awardee+%7C+Published+Researcher+%7C+Patent+Filer)](https://git.io/typing-svg)
 
-![Profile Views](https://komarev.com/ghpvc/?username=barishavm29-ui&color=70a5fd&style=flat-square&label=Profile+Views)
 
 </div>
 
