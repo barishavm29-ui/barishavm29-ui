@@ -2,7 +2,7 @@
 
 ![Header](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Barisha%20V%20M&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=AI%20%26%20Data%20Science%20%7C%20Sustainability%20Tech%20%7C%20Climate%20Policy&descAlignY=62&descSize=16)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=750&lines=Full+Stack+Developer+%7C+Sustainability+Technologist;Building+ESG+%26+Climate+Analytics+Tools;AI+%2B+Data+Science+Graduate+%7C+GPA+8.43;Young+Scientist+Awardee+%7C+Published+Researcher+%7C+Patent+Filer)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Playfair+Display&weight=700&size=26&duration=3000&pause=1000&color=1a1a2e&center=true&vCenter=true&width=750&lines=Full+Stack+Developer+%7C+Sustainability+Technologist;Building+ESG+%26+Climate+Analytics+Tools;AI+%2B+Data+Science+Graduate+%7C+GPA+8.43;Young+Scientist+Awardee+%7C+Published+Researcher+%7C+Patent+Filer)](https://git.io/typing-svg)
 
 ![Profile Views](https://komarev.com/ghpvc/?username=barishavm29-ui&color=70a5fd&style=flat-square&label=Profile+Views)
 
@@ -12,39 +12,19 @@
 
 ## 🌿 About Me
 
-```python
-class Barisha:
-    name         = "Barisha V M"
-    location     = "Nagercoil, Tamil Nadu, India"
-    degree       = "B.Tech – AI & Data Science (GPA: 8.43) | Graduating 2026"
-    current_role = "Junior Developer @ SBros Tech Pvt. Ltd."
+<img align="right" width="340" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif"/>
 
-    stack = [
-        "Next.js", "React", "TypeScript", "Python",
-        "Flask", "PostgreSQL", "FastAPI", "Docker"
-    ]
+Hi, I'm **Barisha** — a final-year AI & Data Science student from Nagercoil, Tamil Nadu, graduating in 2026 with a GPA of **8.43**.
 
-    sustainability_focus = [
-        "Climate Policy & Governance",
-        "ESG & Corporate Sustainability",
-        "Carbon Accountability Tools",
-        "Environmental Data Analytics"
-    ]
+I work as a **Junior Developer at SBros Tech**, building enterprise ERP systems and AI-powered tools for clients across India and Singapore. My technical stack spans **Next.js, Python, PostgreSQL, FastAPI, and Docker**.
 
-    currently_learning = [
-        "Erasmus Mundus → MESPOM / AISS (targeting 2026 intake)",
-        "GIS for Environmental Analysis",
-        "International Development Frameworks",
-        "UNDP Climate Promise Certification"
-    ]
+Beyond code, I'm deeply committed to **sustainability and climate action**. I've independently built and deployed **4 live tools** addressing carbon accountability, ESG transparency, urban green space, and climate vulnerability — because I believe data and technology should serve the planet.
 
-    fun_fact = "Authored a published environmental science chapter at age 14 🌊"
+I'm a **Young Scientist Awardee**, a **published researcher**, and a **patent filer** — and I'm currently working toward a master's in sustainability management through the **Erasmus Mundus** programme (MESPOM / AISS).
 
-    def motto(self):
-        return "Technology is most powerful when it serves the planet."
-```
+> *"Technology is most powerful when it serves the planet."*
 
-<img align="right" width="360" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif"/>
+<br/>
 
 ---
 
