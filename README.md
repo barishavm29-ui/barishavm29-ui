@@ -11,7 +11,7 @@
 
 <img align="right" width="340" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif"/>
 
-Hi, I'm **Barisha** — a final-year AI & Data Science student from Nagercoil, Tamil Nadu, graduating in 2026 with a GPA of **8.43**.
+Hi, I'm **Barisha** — a final-year AI & Data Science student from Nagercoil, Tamil Nadu, graduating in 2026 with a GPA of **8.47**.
 
 I work as a **Junior Developer at SBros Tech**, building enterprise ERP systems and AI-powered tools for clients across India and Singapore. My technical stack spans **Next.js, Python, PostgreSQL, FastAPI, and Docker**.
 
