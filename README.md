@@ -160,7 +160,7 @@ A full-stack platform quantifying personal carbon emissions using India-specific
 
 | Degree | Institution | Year | Score |
 |---|---|---|---|
-| B.Tech – AI & Data Science | Arunachala College of Engineering for Women, Tamil Nadu | 2022 – 2026 | GPA: 8.43 / 10 |
+| B.Tech – AI & Data Science | Arunachala College of Engineering for Women, Tamil Nadu | 2022 – 2026 | GPA: 8.47 / 10 |
 | Higher Secondary (Class XII) | Maria Rafols Mat. Hr. Sec. School, Puthoor | 2021 – 2022 | 83% |
 
 </div>
